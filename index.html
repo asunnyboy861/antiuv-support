@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiUV - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, #ff9a00, #ff3d00);
+            color: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(255, 154, 0, 0.3);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        .section h2 {
+            color: #ff6b00;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            border-bottom: 3px solid #ffedd5;
+            padding-bottom: 10px;
+        }
+        
+        .section h3 {
+            color: #ff8c00;
+            margin: 20px 0 10px 0;
+            font-size: 1.2rem;
+        }
+        
+        .section p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .section ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #fff7ed, #ffedd5);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .contact-box h3 {
+            color: #c2410c;
+            margin-bottom: 15px;
+        }
+        
+        .contact-box a {
+            color: #dc2626;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 15px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>☀️ AntiUV Support</h1>
+        <p>Your personal UV protection companion</p>
+    </div>
+
+    <div class="section">
+        <h2>Welcome to AntiUV Support</h2>
+        <p>Thank you for using AntiUV! We're here to help you stay safe from harmful UV radiation. Below you'll find answers to common questions, troubleshooting guides, and how to contact us if you need further assistance.</p>
+    </div>
+
+    <div class="section">
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: Why is UV data not loading?</div>
+            <p>A: Please ensure that you have granted location permissions and have an active internet connection. AntiUV requires location access to provide accurate UV index data for your current area.</p>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: How accurate is the UV index data?</div>
+            <p>A: AntiUV uses both Apple WeatherKit and Open-Meteo weather services to provide the most accurate real-time UV index data available. Data is typically updated every 15 minutes.</p>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: How does the reapply timer work?</div>
+            <p>A: The timer calculates safe exposure time based on your skin type, SPF value, activity level, and current UV index. We follow WHO recommendations for sunscreen application intervals.</p>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: Why am I not receiving notifications?</div>
+            <p>A: Please ensure that you have enabled notifications for AntiUV in your device Settings > Notifications > AntiUV. Also, check that Do Not Disturb mode is not active.</p>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: Does AntiUV work offline?</div>
+            <p>A: AntiUV requires an internet connection to fetch the latest UV data. However, the timer functionality will continue to work offline once data has been loaded.</p>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">Q: Why is my location showing as "Current Location"?</div>
+            <p>A: This can happen on simulator builds. On real devices, the app will display your actual city and region name based on your location.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Troubleshooting</h2>
+        
+        <h3>Location Issues</h3>
+        <ul>
+            <li>Go to Settings > Privacy & Security > Location Services > AntiUV</li>
+            <li>Ensure "Allow Location Access" is set to "While Using the App"</li>
+            <li>Enable "Precise Location" for best accuracy</li>
+        </ul>
+        
+        <h3>Notification Issues</h3>
+        <ul>
+            <li>Go to Settings > Notifications > AntiUV</li>
+            <li>Toggle "Allow Notifications" on</li>
+            <li>Ensure "Time Sensitive Notifications" are enabled</li>
+        </ul>
+        
+        <h3>Data Loading Issues</h3>
+        <ul>
+            <li>Check your internet connection</li>
+            <li>Pull down on the main screen to refresh data</li>
+            <li>Restart the app if issues persist</li>
+            <li>Ensure you're running the latest version of iOS</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Feature Overview</h2>
+        <ul>
+            <li><strong>Real-time UV Index:</strong> Get accurate UV levels for your current location</li>
+            <li><strong>Personalized Recommendations:</strong> Custom advice based on your skin type</li>
+            <li><strong>Sunscreen Reminders:</strong> Get notified when it's time to reapply sunscreen</li>
+            <li><strong>Safety Timer:</strong> Track your safe sun exposure time</li>
+            <li><strong>Widget Support:</strong> View UV index directly on your home screen</li>
+            <li><strong>HealthKit Integration:</strong> Sync your sun exposure data with Apple Health</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Contact Support</h2>
+        <p>If you can't find the answer to your question in our FAQ or need further assistance, our support team is here to help.</p>
+        
+        <div class="contact-box">
+            <h3>Email Us</h3>
+            <p>For support inquiries, feature requests, or feedback, please contact us at:</p>
+            <a href="mailto:iocompile67692@gmail.com">iocompile67692@gmail.com</a>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #92400e;">We typically respond within 24-48 hours on business days.</p>
+        </div>
+        
+        <p style="margin-top: 20px;">When contacting support, please include:</p>
+        <ul>
+            <li>Your device model (e.g., iPhone 15 Pro)</li>
+            <li>iOS version (e.g., iOS 17.4)</li>
+            <li>App version (found in Settings > AntiUV)</li>
+            <li>Detailed description of the issue</li>
+            <li>Screenshots if applicable</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 AntiUV. All rights reserved.</p>
+        <p style="margin-top: 5px;">Stay safe in the sun! ☀️</p>
+    </div>
+</body>
+</html>
